@@ -10,7 +10,6 @@
 
 <a href="https://asmaa-mestaoui.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit_my_site-22D3EE?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/asma%C3%A2-mestaoui/"><img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://leetcode.com/u/asmaa5678/"><img src="https://img.shields.io/badge/LeetCode-asmaa5678-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode"></a>
 <img src="https://komarev.com/ghpvc/?username=asmaa5678&style=for-the-badge&color=f72585&label=PROFILE+VIEWS" alt="Profile views">
 
 </div>
